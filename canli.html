@@ -17,6 +17,10 @@
 
     <div id="menubar">
 
+        <button id="menyu-dugme" type="button" aria-label="Menyu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
         <div style="display: inline; margin-left: 40px;">
             <a href="index.html"><img id="logo" src="photos/logosvg.svg" alt="logo"></a>
         </div>
@@ -56,12 +60,16 @@
         <div class="axan-track" id="axan-track"></div>
     </div>
 
-    <a class="yan-mobil yan-mobil-sol" href="ENDIRME_LINKI" target="_blank">
+    <a class="mobil-genis" href="photos/404xeber.apk" download="" target="_blank">
+        <img src="photos/mobil-genis.png" alt="404 Xəbər mobil">
+    </a>
+
+    <a class="yan-mobil yan-mobil-sol" href="photos/404xeber.apk" download="" target="_blank">
         <img src="photos/reksol.png" alt="404 Xəbər mobil">
     </a>
 
-    <a class="yan-mobil yan-mobil-sag" href="ENDIRME_LINKI" target="_blank">
-        <img src="photos/reksol.png" alt="404 Xəbər mobil">
+    <a class="yan-mobil yan-mobil-sag" href="photos/404xeber.apk" download="" target="_blank">
+        <img src="photos/reksag.png" alt="404 Xəbər mobil">
     </a>
 
     <main>
@@ -124,6 +132,26 @@
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </main>
+
+    <footer id="footer">
+        <div class="footer-yazi">© 2026 404xeber.com - Bütün hüquqlar qorunur.</div>
+
+        <div class="footer-sosial">
+            <a class="s-youtube" href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+            <a class="s-instagram" href="https://www.instagram.com" target="_blank" rel="noopener"
+                aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a class="s-facebook" href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a class="s-twitter" href="https://x.com" target="_blank" rel="noopener" aria-label="X (Twitter)">
+                <i class="fa-brands fa-x-twitter"></i>
+            </a>
+        </div>
+    </footer>
 
     <script src="xeberler.js"></script>
 
@@ -215,7 +243,7 @@
         (function () {
 
             const SEHERLER = [
-                ["Abşeron (Xırdalan)", 40.4486, 49.7536], ["Ağcabədi", 40.05, 47.46], ["Ağdam", 39.9906, 46.9306],
+                ["Abşeron", 40.4486, 49.7536], ["Ağcabədi", 40.05, 47.46], ["Ağdam", 39.9906, 46.9306],
                 ["Ağdaş", 40.6497, 47.4731], ["Ağstafa", 41.1194, 45.4528], ["Ağsu", 40.5697, 48.3925],
                 ["Astara", 38.4561, 48.8731], ["Babək", 39.15, 45.45], ["Bakı", 40.4093, 49.8671],
                 ["Balakən", 41.7258, 46.4042], ["Bərdə", 40.3744, 47.1264], ["Beyləqan", 39.7725, 47.6194],
@@ -311,6 +339,35 @@
             siyahiQur();
             yukle();
             setInterval(yukle, 10 * 60 * 1000);
+        })();
+    </script>
+
+    <script>
+        (function () {
+            const dugme = document.getElementById("menyu-dugme");
+            const nav = document.querySelector("#menubar nav");
+            if (!dugme || !nav) return;
+
+            const ikon = dugme.querySelector("i");
+
+            function bagla() {
+                nav.classList.remove("acik");
+                ikon.className = "fa-solid fa-bars";
+                dugme.setAttribute("aria-expanded", "false");
+            }
+
+            dugme.addEventListener("click", () => {
+                const acildi = nav.classList.toggle("acik");
+                ikon.className = acildi ? "fa-solid fa-xmark" : "fa-solid fa-bars";
+                dugme.setAttribute("aria-expanded", acildi);
+            });
+
+
+            document.addEventListener("click", e => {
+                if (!nav.contains(e.target) && !dugme.contains(e.target)) bagla();
+            });
+            document.addEventListener("keydown", e => { if (e.key === "Escape") bagla(); });
+            window.addEventListener("resize", () => { if (innerWidth > 1100) bagla(); });
         })();
     </script>
 
