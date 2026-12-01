@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="photos/kublogo.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 Xəbər idman</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.css">
+</head>
+
+<body>
+    <div id="menubar">
+
+        <button id="menyu-dugme" type="button" aria-label="Menyu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div style="display: inline; margin-left: 40px;">
+            <a href="index.html"><img id="logo" src="photos/logosvg.svg" alt="logo"></a>
+        </div>
+
+        <nav>
+            <a href="esas.html"><i class="fas fa-home" style="color: rgb(255, 255, 255);"></i> ƏSAS</a>
+            <a href="olke.html"><i class="fas fa-globe" style="color: rgb(255, 255, 255);"></i> ÖLKƏ</a>
+            <a href="siyaset.html"><i class="fa-solid fa-handshake" style="color: rgb(255, 255, 255);"></i> SİYASƏT</a>
+            <a href="dunya.html"><i class="fa-solid fa-earth-americas" style="color: rgb(255, 255, 255);"></i> DÜNYA</a>
+            <a href="idman.html" class="active"><i id="icon" class="fa-regular fa-futbol"
+                    style="color: rgb(255, 255, 255);"></i> İDMAN</a>
+            <a class="boz" href="canli.html" target="_blank"><span><i id="canliikon" class="fa-solid fa-satellite-dish"
+                        style="color: rgb(255, 255, 255);"></i> CANLI</span></a>
+        </nav>
+        <div id="hava">
+            <button id="hava-dugme" type="button">
+                <span id="hava-sheher">Bakı</span>
+                <i id="hava-ikon" class="fa-solid fa-cloud"></i>
+                <span id="hava-derece">--°</span>
+                <i class="fa-solid fa-chevron-down" id="hava-ox"></i>
+            </button>
+            <div id="hava-siyahi"></div>
+        </div>
+
+        <button id="axtaris-dugme" aria-label="Axtarış">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <div id="axtaris-panel">
+            <input id="axtaris-input" type="text" placeholder="Xəbər axtar..." autocomplete="off">
+            <div id="axtaris-netice"></div>
+        </div>
+
+    </div>
+    <div class="axan-yazi">
+        <div class="axan-track" id="axan-track"></div>
+    </div>
+
+    <a class="mobil-genis" href="photos/404xeber.apk" download="" target="_blank">
+        <img src="photos/mobil-genis.png" alt="404 Xəbər mobil">
+    </a>
+
+    <a class="yan-mobil yan-mobil-sol" href="photos/404xeber.apk" download="" target="_blank">
+        <img src="photos/reksol.png" alt="404 Xəbər mobil">
+    </a>
+
+    <a class="yan-mobil yan-mobil-sag" href="photos/404xeber.apk" download="" target="_blank">
+        <img src="photos/reksag.png" alt="404 Xəbər mobil">
+    </a>
+
+
+
+    <main class="xeberler">
+        <div class="xeber-siyahisi">
+
+            <a class="xeberlink" href="xeber.html?id=97">
+                <article class="xeber-karti">
+                    <img src="https://metbuat.az/storage/news/2026/12/01/hall-siti-nin-hucumcusu-5-oyuna-5-qol-vurdu-nlyq7p_m.webp"
+                        alt="">
+                    <div class="xeber-melumat">
+
+                        <h2>“Hall Siti”nin hücumçusu 5 oyuna 5 qol vurdu</h2>
+                        <span class="xeber-tarixi">1 Dekabr 2026, 23:01</span>
+                    </div>
+                </article>
+
+            </a>
+
+            <a class="xeberlink" href="xeber.html?id=98">
+                <article class="xeber-karti">
+                    <img src="https://metbuat.az/storage/news/2026/12/01/kenan-yildiz-3-aydan-sonra-yuventus-un-mesqine-qayitdi-n9zi8t_m.webp"
+                        alt="">
+                    <div class="xeber-melumat">
+                        <h2>Kenan Yıldız 3 aydan sonra “Yuventus”un məşqinə qayıtdı</h2>
+                        <span class="xeber-tarixi">1 Dekabr 2026, 22:48</span>
+
+                    </div>
+                </article>
+            </a>
+
+            <a class="xeberlink" href="xeber.html?id=99">
+                <article class="xeber-karti">
+                    <img src="https://metbuat.az/storage/news/2026/12/01/mourinyo-arda-guler-barede-cqaaic_m.webp">
+                    <div class="xeber-melumat">
+                        <h2>Mourinyo Arda Güler barədə: “Qərar verən mənəm”</h2>
+                        <span class="xeber-tarixi">1 Dekabr 2026, 21:42</span>
+
+                    </div>
+                </article>
+
+            </a>
+
+        </div>
+    </main>
+
+
+    <section id="slider">
+        <div id="slider-sekil">
+            <a id="slider-link" href="#">
+                <img id="slider-img" src="" alt="">
+                <h2 id="slider-basliq"></h2>
+            </a>
+            <button id="sol-ox" aria-label="Əvvəlki">&#10094;</button>
+            <button id="sag-ox" aria-label="Növbəti">&#10095;</button>
+        </div>
+        <div id="slider-nomreler"></div>
+    </section>
+
+    <main class="xeberler" style="margin-top: 35px !important;">
+        <div class="xeber-siyahisi">
+
+            <a class="xeberlink" href="xeber.html?id=100">
+                <article class="xeber-karti">
+                    <img src="https://metbuat.az/storage/news/2026/11/30/iki-ulduz-futbolcu-mubadile-edile-biler-e15ehn_m.webp"
+                        alt="">
+                    <div class="xeber-melumat">
+
+                        <h2>İki ulduz futbolçu mübadilə edilə bilər</h2>
+                        <span class="xeber-tarixi">30 Noyabr 2026, 19:05</span>
+                    </div>
+                </article>
+
+            </a>
+
+            <a class="xeberlink" href="xeber.html?id=101">
+                <article class="xeber-karti">
+                    <img src="https://metbuat.az/storage/news/2026/11/29/ispaniya-klublari-holanni-isteyir-imnjy9_m.webp"
+                        alt="">
+                    <div class="xeber-melumat">
+                        <h2>İspaniya klubları Holannı istəyir</h2>
+                        <span class="xeber-tarixi">30 Noyabr 2026, 11:51</span>
+
+                    </div>
+                </article>
+            </a>
+
+            <a class="xeberlink" href="xeber.html?id=102">
+                <article class="xeber-karti">
+                    <img
+                        src="https://metbuat.az/storage/news/2026/11/30/meshur-futbolcu-karyerasini-yekunlasdirir-4vacgv_p.webp">
+                    <div class="xeber-melumat">
+                        <h2>Məşhur futbolçu karyerasını yekunlaşdırır</h2>
+                        <span class="xeber-tarixi">30 Noyabr 2026, 10:48</span>
+
+                    </div>
+                </article>
+
+            </a>
+
+        </div>
+
+        <div class="sehifeleme">
+            <a href="idman.html">1</a>
+            <a href="idman2.html" class="aktiv">2</a>
+
+        </div>
+
+    </main>
+
+    <footer id="footer">
+        <div class="footer-yazi">© 2026 404xeber.com - Bütün hüquqlar qorunur.</div>
+
+        <div class="footer-sosial">
+            <a class="s-youtube" href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+            <a class="s-instagram" href="https://www.instagram.com" target="_blank" rel="noopener"
+                aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a class="s-facebook" href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a class="s-twitter" href="https://x.com" target="_blank" rel="noopener" aria-label="X (Twitter)">
+                <i class="fa-brands fa-x-twitter"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="xeberler.js"></script>
+
+    <script>
+        (function () {
+            const track = document.getElementById("axan-track");
+            if (!track || typeof xeberler === "undefined" || !xeberler.length) return;
+
+            function doldur() {
+                xeberler.forEach(x => {
+                    const a = document.createElement("a");
+                    a.className = "axan-xeber";
+                    a.href = "xeber.html?id=" + x.id;
+                    a.textContent = x.basliq;
+                    track.appendChild(a);
+                });
+            }
+
+            doldur();
+            let n = 0;
+            while (track.scrollWidth < track.parentElement.clientWidth * 2 && n++ < 20) doldur();
+
+            const en = track.scrollWidth;
+            track.style.setProperty("--mesafe", en + "px");
+            track.style.animationDuration = (en / 70) + "s";
+
+            track.innerHTML += track.innerHTML;
+        })();
+    </script>
+
+    <script>
+        (function () {
+            const dugme = document.getElementById("axtaris-dugme");
+            const panel = document.getElementById("axtaris-panel");
+            const input = document.getElementById("axtaris-input");
+            const netice = document.getElementById("axtaris-netice");
+            if (!dugme || typeof xeberler === "undefined") return;
+
+
+            function norm(s) {
+                return s.toLocaleLowerCase("az")
+                    .replace(/ə/g, "e")
+                    .replace(/ı/g, "i")
+                    .normalize("NFD")
+                    .replace(/[\u0300-\u036f]/g, "");
+            }
+
+            dugme.addEventListener("click", () => {
+                panel.classList.toggle("aktiv");
+                if (panel.classList.contains("aktiv")) input.focus();
+            });
+
+
+            document.addEventListener("click", e => {
+                if (!panel.contains(e.target) && !dugme.contains(e.target))
+                    panel.classList.remove("aktiv");
+            });
+            document.addEventListener("keydown", e => {
+                if (e.key === "Escape") panel.classList.remove("aktiv");
+            });
+
+            input.addEventListener("input", () => {
+                const sozler = norm(input.value).split(/\s+/).filter(Boolean);
+                netice.innerHTML = "";
+                if (!sozler.length) return;
+
+
+                const tapilan = xeberler.filter(x => {
+                    const b = norm(x.basliq);
+                    return sozler.every(s => b.includes(s));
+                });
+
+                if (!tapilan.length) {
+                    netice.innerHTML = '<div class="bos">Nəticə tapılmadı</div>';
+                    return;
+                }
+
+                tapilan.slice(0, 10).forEach(x => {
+                    const a = document.createElement("a");
+                    a.href = "xeber.html?id=" + x.id;
+                    a.textContent = x.basliq;
+                    netice.appendChild(a);
+                });
+            });
+        })();
+    </script>
+
+    <script>
+        (function () {
+
+            const SEHERLER = [
+                ["Abşeron", 40.4486, 49.7536], ["Ağcabədi", 40.05, 47.46], ["Ağdam", 39.9906, 46.9306],
+                ["Ağdaş", 40.6497, 47.4731], ["Ağstafa", 41.1194, 45.4528], ["Ağsu", 40.5697, 48.3925],
+                ["Astara", 38.4561, 48.8731], ["Babək", 39.15, 45.45], ["Bakı", 40.4093, 49.8671],
+                ["Balakən", 41.7258, 46.4042], ["Bərdə", 40.3744, 47.1264], ["Beyləqan", 39.7725, 47.6194],
+                ["Biləsuvar", 39.4597, 48.5508], ["Cəbrayıl", 39.4, 47.027], ["Cəlilabad", 39.2069, 48.5111],
+                ["Culfa", 38.9553, 45.6311], ["Daşkəsən", 40.52, 46.08], ["Füzuli", 39.6, 47.145],
+                ["Gədəbəy", 40.57, 45.81], ["Gəncə", 40.6828, 46.3606], ["Goranboy", 40.6106, 46.7894],
+                ["Göyçay", 40.6531, 47.7403], ["Göygöl", 40.5844, 46.3153], ["Hacıqabul", 40.0386, 48.9206],
+                ["İmişli", 39.8697, 48.0553], ["İsmayıllı", 40.7872, 48.1514], ["Kəlbəcər", 40.1022, 46.0369],
+                ["Kəngərli", 39.39, 45.17], ["Kürdəmir", 40.3453, 48.1642], ["Qax", 41.4189, 46.9208],
+                ["Qazax", 41.0969, 45.3656], ["Qəbələ", 40.9814, 47.8458], ["Qobustan", 40.5328, 48.9269],
+                ["Quba", 41.3611, 48.5133], ["Qubadlı", 39.345, 46.578], ["Qusar", 41.4281, 48.4297],
+                ["Laçın", 39.6383, 46.5461], ["Lənkəran", 38.7529, 48.8475], ["Lerik", 38.7736, 48.4142],
+                ["Masallı", 39.0344, 48.6586], ["Mingəçevir", 40.7703, 47.0496], ["Naftalan", 40.5069, 46.8219],
+                ["Naxçıvan", 39.2089, 45.4122], ["Neftçala", 39.3694, 49.2494], ["Oğuz", 41.0722, 47.465],
+                ["Ordubad", 38.9061, 46.0231], ["Saatlı", 39.9314, 48.3708], ["Sabirabad", 39.9869, 48.4786],
+                ["Salyan", 39.5978, 48.9786], ["Samux", 40.77, 46.41], ["Sədərək", 39.71, 44.88],
+                ["Siyəzən", 41.0786, 49.1119], ["Sumqayıt", 40.5855, 49.6317], ["Şahbuz", 39.4056, 45.5731],
+                ["Şamaxı", 40.6314, 48.6414], ["Şəki", 41.1975, 47.1571], ["Şəmkir", 40.8297, 46.0178],
+                ["Şərur", 39.5547, 44.9808], ["Şirvan", 39.9318, 48.9206], ["Şuşa", 39.7597, 46.7469],
+                ["Tərtər", 40.3444, 46.9333], ["Tovuz", 40.9922, 45.6286], ["Ucar", 40.5183, 47.6528],
+                ["Xaçmaz", 41.4591, 48.8021], ["Xankəndi", 39.8153, 46.7519], ["Xızı", 40.9097, 49.0742],
+                ["Xocalı", 39.91, 46.79], ["Xocavənd", 39.79, 47.11], ["Yardımlı", 38.9064, 48.2403],
+                ["Yevlax", 40.6186, 47.15], ["Zaqatala", 41.6296, 46.6436], ["Zəngilan", 39.085, 46.654],
+                ["Zərdab", 40.215, 47.7122]
+            ].sort((a, b) => a[0].localeCompare(b[0], "az"));
+
+            const hava = document.getElementById("hava");
+            const dugme = document.getElementById("hava-dugme");
+            const siyahi = document.getElementById("hava-siyahi");
+            const sheherAd = document.getElementById("hava-sheher");
+            const ikon = document.getElementById("hava-ikon");
+            const derece = document.getElementById("hava-derece");
+            if (!hava) return;
+
+
+            function ikonSec(kod, gunduz) {
+                if (kod === 0) return gunduz ? "fa-sun" : "fa-moon";
+                if (kod <= 2) return gunduz ? "fa-cloud-sun" : "fa-cloud-moon";
+                if (kod === 3) return "fa-cloud";
+                if (kod === 45 || kod === 48) return "fa-smog";
+                if ((kod >= 51 && kod <= 57) || (kod >= 61 && kod <= 65) || kod === 80) return "fa-cloud-rain";
+                if (kod === 66 || kod === 67 || kod === 81 || kod === 82) return "fa-cloud-showers-heavy";
+                if ((kod >= 71 && kod <= 77) || kod === 85 || kod === 86) return "fa-snowflake";
+                if (kod >= 95) return "fa-cloud-bolt";
+                return "fa-cloud";
+            }
+
+            let cari = "Bakı";
+            try { cari = localStorage.getItem("hava-sheher") || "Bakı"; } catch (e) { }
+            if (!SEHERLER.some(s => s[0] === cari)) cari = "Bakı";
+
+            async function yukle() {
+                const s = SEHERLER.find(x => x[0] === cari);
+                sheherAd.textContent = s[0];
+                try {
+                    const url = "https://api.open-meteo.com/v1/forecast?latitude=" + s[1] +
+                        "&longitude=" + s[2] + "&current=temperature_2m,weather_code,is_day&timezone=auto";
+                    const r = await fetch(url);
+                    const d = (await r.json()).current;
+                    ikon.className = "fa-solid " + ikonSec(d.weather_code, d.is_day === 1);
+                    derece.textContent = Math.round(d.temperature_2m) + "°";
+                } catch (e) {
+                    derece.textContent = "--°";
+                }
+            }
+
+            function siyahiQur() {
+                siyahi.innerHTML = "";
+                SEHERLER.forEach(s => {
+                    const b = document.createElement("button");
+                    b.type = "button";
+                    b.textContent = s[0];
+                    if (s[0] === cari) b.className = "secili";
+                    b.addEventListener("click", () => {
+                        cari = s[0];
+                        try { localStorage.setItem("hava-sheher", cari); } catch (e) { }
+                        hava.classList.remove("aktiv");
+                        siyahiQur();
+                        yukle();
+                    });
+                    siyahi.appendChild(b);
+                });
+            }
+
+            dugme.addEventListener("click", () => {
+                hava.classList.toggle("aktiv");
+                const sec = siyahi.querySelector(".secili");
+                if (sec && hava.classList.contains("aktiv")) sec.scrollIntoView({ block: "center" });
+            });
+            document.addEventListener("click", e => { if (!hava.contains(e.target)) hava.classList.remove("aktiv"); });
+            document.addEventListener("keydown", e => { if (e.key === "Escape") hava.classList.remove("aktiv"); });
+
+            siyahiQur();
+            yukle();
+            setInterval(yukle, 10 * 60 * 1000);
+        })();
+    </script>
+
+    <script>
+        (function () {
+            const dugme = document.getElementById("menyu-dugme");
+            const nav = document.querySelector("#menubar nav");
+            if (!dugme || !nav) return;
+
+            const ikon = dugme.querySelector("i");
+
+            function bagla() {
+                nav.classList.remove("acik");
+                ikon.className = "fa-solid fa-bars";
+                dugme.setAttribute("aria-expanded", "false");
+            }
+
+            dugme.addEventListener("click", () => {
+                const acildi = nav.classList.toggle("acik");
+                ikon.className = acildi ? "fa-solid fa-xmark" : "fa-solid fa-bars";
+                dugme.setAttribute("aria-expanded", acildi);
+            });
+
+            
+            document.addEventListener("click", e => {
+                if (!nav.contains(e.target) && !dugme.contains(e.target)) bagla();
+            });
+            document.addEventListener("keydown", e => { if (e.key === "Escape") bagla(); });
+            window.addEventListener("resize", () => { if (innerWidth > 1100) bagla(); });
+        })();
+    </script>
+
+
+
+</body>
+
+</html>
